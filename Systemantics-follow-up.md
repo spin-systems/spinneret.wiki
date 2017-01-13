@@ -70,4 +70,16 @@
 -,:third is to engage from the top to lower level(s) at each run [i.e. once]
 -,:fourth is to engage from the top to lower level(s) continually
 -,:finally could rely on the agent to recurse back up for some objective built in [i.e. not guaranteed, but feasible]
+-..could imagine as 'environmental feature/tendency (not 'norm' but conditions)
+
+-factors involved in compartmentalisation return or failure to do so
+-:system condition
+-,:power to switch
+-,:burn out/demolition
+-,:overextension (invalid extent of spread or invalid in combination)
+
+-network diagram tools are connected to but don't imply an analysis
+-,visualisation can be exploratory/may just propound existing testament (as in 'propounding party' of a will)
+-..not the same as it being confirmatory, though may produce evidenced thread of advocacy
+-.,issue in that case would be whether you could remove the confirmation bias (see earlier note on 'sovereignty' and an ersatz rather than specified term)
 ```
