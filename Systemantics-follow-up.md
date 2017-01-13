@@ -24,6 +24,11 @@
 -..see: notes on [non-pseudoscientific interpretation of] 'tulpa' concept
 -.,associatedly, constructed languages (see: [conlang](https://en.wikipedia.org/wiki/Constructed_language)) are not by necessity a system (though may be used in one),
 -.,though may be with things like grammar attached
+-,:'anarchy' is also not a system, but generally a harmful concept
+-..this is almost lack of a system, therefore no opposition to its function
+-.,e.g. politically, seen in states at war (arguably including criminal organisations), 
+-.,generally not sure this is a good way to consider anything, requires a removal of control
+-.,"systems" thinking is generally tied more to control theory in engineering and dynamical systems
 
 -another interesting consideration is, given the assumption that 'systems' are computational,
 -,but that they have paper analogues
