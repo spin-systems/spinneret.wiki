@@ -87,4 +87,9 @@
 -,visualisation can be exploratory/may just propound existing testament (as in 'propounding party' of a will)
 -..not the same as it being confirmatory, though may produce evidenced thread of advocacy
 -.,issue in that case would be whether you could remove the confirmation bias (see earlier note on 'sovereignty' and an ersatz rather than specified term)
+
+-NB: a parser consumes tokens and flicks between states based on said tokens
+-,may also be interested in how nondeterministic finite automata are transformed into deterministic ones
+-,the idea being basically to make new meta-states that are actually sets of states
+-,then you hop between those states deterministically
 ```
