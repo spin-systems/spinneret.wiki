@@ -1,4 +1,4 @@
-```
+```mmd
 -Follow-up notes after [scaling-reads :: Systemantics (1975)](https://github.com/spin-systems/scaling-reads/wiki/Systemantics-%281975%29) by John Gall (part humour, part seeming semi-satirical on von Bertalanffy's gargantuan work of _General Systems Theory_, or distilling a different view on the same issue with less ties to institutional justification — many programmers have written of gleaning useful insight from it)
 -'scaling' not stated as such but as an axiom of a transition between two different genres of system
 -'research' appears about three times in the text:
@@ -15,4 +15,13 @@
 
 -notable that it's difficult to point at even vague aspects without line numbers
 -,a good notation system would solve this (CITO ontology was one partial solution suggested)
+
+-the statement that mode of failure of a complex system cannot be predicted from its structure begs the question of what purpose structure therefore serves
+-,or inversely, perhaps suggests to the reader to be flexible with such structure within the limits of evidently unacceptable ones (as opposed to the impulse to gravitate to 'pet schemes', as the author terms _Systems delusions_).
+
+-if a system is not to be created (first principle in Ch. X), the question arises of alternatives:
+-:a 'thoughtform' is not really a system, more a way of considering the existing one (set of norms/habits is not a system in itself)
+-..see: notes on [non-pseudoscientific interpretation of] 'tulpa' concept
+-.,associatedly, constructed languages (see: [conlang](https://en.wikipedia.org/wiki/Constructed_language)) are not by necessity a system (though may be used in one),
+-.,though may be with things like grammar attached
 ```
