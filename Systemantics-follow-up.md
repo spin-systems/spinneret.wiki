@@ -52,4 +52,22 @@
 -..e.g. to observe a series of threads from other students/researchers etc.,
 -,so as to obtain an overview and/or engage in the construction of views of others
 -,in ways similar to Q&A sites disseminate/correct/debate the creation of meaningful response
+
+-compartmentalising (i.e. hierarchy of) view of process:
+-:principle observation 1 - what's created below is not equal but unclear if that alters it
+-,:principle observation 2 - neglect of going _upward_ in the hierarchy is an avoidant kind of vertigo
+-..example: Stumpf notes that a giant connected component is defined for growing networks (only),
+-.,which lends itself to the [frequent] restriction of biological analyses to the nodes in this largest component
+-.,the assumptions here are not above questioning, the segmenting is sometimes valid but may oversimplify (incomplete nature of biological datasets/basic assumption of non-connectivity/indirect connectivity/tissue specific alterations/lineage development effects)
+-,,without inbuilt necessary (/automated) checks the overview is only a one time orientation, not a process in the same sense as originally intended
+-..however compartmentalising frequently leads to precisely this abandonment since the lower hierarchy self-coheres/no inbuilt shuffling etc.
+
+-this can be seen as an inbuilt tendency to simple 'compartmentalisation' systems
+-,the move to some more complex system would need a mechanism to mix these
+-..possible to think of multiple such mechanisms:
+-:first is to restrict the system so as not to truly allow abandonment from the top level
+-,:second is to restrict the system start state at each run [i.e. with non-continuous runs] to force return to top level
+-,:third is to engage from the top to lower level(s) at each run [i.e. once]
+-,:fourth is to engage from the top to lower level(s) continually
+-,:finally could rely on the agent to recurse back up for some objective built in [i.e. not guaranteed, but feasible]
 ```
