@@ -1,0 +1,15 @@
+```
+-Follow-up notes after [scaling-reads :: Systemantics (1975)](https://github.com/spin-systems/scaling-reads/wiki/Systemantics-%281975%29) by John Gall (part humour, part seeming semi-satirical on von Bertalanffy's gargantuan work of _General Systems Theory_, or distilling a different view on the same issue with less ties to institutional justification (many programmers have written of gleaning useful insight from it)
+-'scaling' not stated as such but as an axiom of a transition between two different genres of system
+-'research' appears about three times in the text:
+-:firstly, noting that research (biological/psychological) links the impulse to make systems to nesting and token collecting behaviours in birds and higher primates respectively,
+-,:secondly, in a general criticism of research organisations' handling of the research process,
+-..in taking credit for research as 'their consequence',
+-.,and, somewhat relatedly, with research papers being confused as 'output' of biomedical research drives
+-..(where the 'goal' as such is patient outcome - note that this is not incompatible with basic-research prioritising science cf. "translational")
+-,:most importantly for me, "the potential for first-rate research" is noted in the enigmatic border crossing from simple system to complex: which is a necessary bridge to pass over, as "a complex working system cannot be made from scratch" according to the author
+-..(musing:) this "unknown mechanism", echoes the "sovereign moments" of the act of writing over any given product
+-.,such moments are not quite created by the author, but rather an effect of the machinery running
+-.,as _traditio_ refers to a surrendering of possession/handing down,
+-.."at once an example and an essence, an event and a rule"
+```
