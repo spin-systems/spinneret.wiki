@@ -1,5 +1,5 @@
 ```
--Follow-up notes after [scaling-reads :: Systemantics (1975)](https://github.com/spin-systems/scaling-reads/wiki/Systemantics-%281975%29) by John Gall (part humour, part seeming semi-satirical on von Bertalanffy's gargantuan work of _General Systems Theory_, or distilling a different view on the same issue with less ties to institutional justification (many programmers have written of gleaning useful insight from it)
+-Follow-up notes after [scaling-reads :: Systemantics (1975)](https://github.com/spin-systems/scaling-reads/wiki/Systemantics-%281975%29) by John Gall (part humour, part seeming semi-satirical on von Bertalanffy's gargantuan work of _General Systems Theory_, or distilling a different view on the same issue with less ties to institutional justification — many programmers have written of gleaning useful insight from it)
 -'scaling' not stated as such but as an axiom of a transition between two different genres of system
 -'research' appears about three times in the text:
 -:firstly, noting that research (biological/psychological) links the impulse to make systems to nesting and token collecting behaviours in birds and higher primates respectively,
