@@ -32,4 +32,15 @@
 -,whether you may productively move discussion or analysis of 'systems' from one to the other
 -,i.e. beyond 'spreadsheets look like accounting paper', e.g. Pascal's _liasses_ (bundles)
 -..reactive programming and permutation (order) being the underlying lines of thought respectively
+
+-separately from the above, but another spin on the concept, is that of a paper/book as producing a given set of reactions from its embedded arguments etc.
+-,the book (paper, etc.) is not a 'system' [rather it is the extant system of book publishing/purchasing + readership]
+-,a different manner of interacting with such a system is therefore more of an entry into the existing one,
+-,perhaps with embedded percept of what exactly should be the focal plane of the reader
+-..this is not as manipulative as perhaps it sounds, any more than it is to say that "Twitter lends itself to summary/brief quotation" or "Kindles lend themselves to private annotation creation", and so on and so forth
+-,for example, to centre the 'sovereign moment' of an ersatz communication during reading
+-..this would open up the argumentation logic of an author to study rather than leave it detached in the act of reading,
+-.,(could also be seen as bridging some sort of gap between those interested in a subject and those currently reading about it)
+-..e.g. someone reading about a particular transcription factor and those who study it,
+-.,or something much less concrete, to whatever degree of generality one might venture in threading lines of enquiry through a corpora of media
 ```
