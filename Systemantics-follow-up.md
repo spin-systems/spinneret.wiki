@@ -43,4 +43,13 @@
 -.,(could also be seen as bridging some sort of gap between those interested in a subject and those currently reading about it)
 -..e.g. someone reading about a particular transcription factor and those who study it,
 -.,or something much less concrete, to whatever degree of generality one might venture in threading lines of enquiry through a corpora of media
+
+-thought experiments like the above highlight the manner in which "time and effort consumed in caring for and feeding the system" can be maintained at varying degrees of usefulness,
+-,whether on the item of study
+-..(e.g. transcription factor)
+-,or a given text (despite this not being the object of study, only a means),
+-,or on the field of study
+-..e.g. to observe a series of threads from other students/researchers etc.,
+-,so as to obtain an overview and/or engage in the construction of views of others
+-,in ways similar to Q&A sites disseminate/correct/debate the creation of meaningful response
 ```
