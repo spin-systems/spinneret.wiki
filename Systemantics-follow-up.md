@@ -12,4 +12,7 @@
 -.,such moments are not quite created by the author, but rather an effect of the machinery running
 -.,as _traditio_ refers to a surrendering of possession/handing down,
 -.."at once an example and an essence, an event and a rule"
+
+-notable that it's difficult to point at even vague aspects without line numbers
+-,a good notation system would solve this (CITO ontology was one partial solution suggested)
 ```
