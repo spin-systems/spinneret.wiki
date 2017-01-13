@@ -24,4 +24,12 @@
 -..see: notes on [non-pseudoscientific interpretation of] 'tulpa' concept
 -.,associatedly, constructed languages (see: [conlang](https://en.wikipedia.org/wiki/Constructed_language)) are not by necessity a system (though may be used in one),
 -.,though may be with things like grammar attached
+
+-another interesting consideration is, given the assumption that 'systems' are computational,
+-,but that they have paper analogues
+-..e.g. Turing's paper machines, as well as Searle's [refuted] Chinese Room
+-,and that paper is often a site of simple planning/blueprinting design
+-,whether you may productively move discussion or analysis of 'systems' from one to the other
+-,i.e. beyond 'spreadsheets look like accounting paper', e.g. Pascal's _liasses_ (bundles)
+-..reactive programming and permutation being the underlying lines of thought respectively
 ```
