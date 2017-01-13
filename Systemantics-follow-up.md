@@ -31,5 +31,5 @@
 -,and that paper is often a site of simple planning/blueprinting design
 -,whether you may productively move discussion or analysis of 'systems' from one to the other
 -,i.e. beyond 'spreadsheets look like accounting paper', e.g. Pascal's _liasses_ (bundles)
--..reactive programming and permutation being the underlying lines of thought respectively
+-..reactive programming and permutation (order) being the underlying lines of thought respectively
 ```
